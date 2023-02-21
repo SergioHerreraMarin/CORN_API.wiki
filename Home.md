@@ -1,0 +1,31 @@
+Bienvenido a la Wiki de la base de datos "Corndb". Esta base de datos ha sido diseñada para ser utilizada en una aplicación de transferencias de moneda, y se compone de dos tablas: "Users" y "Transactions".
+
+
+La base de datos "Corndb" se compone de dos tablas:
+
+Users
+La tabla "Users" se utiliza para almacenar información sobre los usuarios de la aplicación. Contiene las siguientes columnas:
+
+userPhoneNumber (clave primaria): el número de teléfono del usuario.
+userName: el nombre del usuario.
+userLastName: el apellido del usuario.
+userEmail: el correo electrónico del usuario.
+balance: el saldo actual del usuario.
+Transactions
+La tabla "Transactions" se utiliza para almacenar información sobre las transacciones realizadas por los usuarios de la aplicación. Contiene las siguientes columnas:
+
+id (clave primaria): un identificador único para cada transacción, autoincremental.
+origin (clave externa): el número de teléfono del usuario que envía el dinero.
+destination (clave externa): el número de teléfono del usuario que recibe el dinero.
+amount: el monto de la transacción.
+token: un código de seguridad generado para cada transacción.
+accepted: un indicador booleano que muestra si la transacción ha sido aceptada o no.
+timeSetup: la fecha y hora en que se configuró la transacción.
+timeStart: la fecha y hora en que se inició la transacción.
+timeFinish: la fecha y hora en que se completó la transacción.
+timeAccept: la fecha y hora en que se aceptó la transacción.
+Las columnas "origin" y "destination" son claves externas que se refieren a la columna "userPhoneNumber" de la tabla "Users".
+
+![image](https://user-images.githubusercontent.com/73801768/220382803-9462d976-6d0d-4703-b6e3-18675c948e1b.png)
+
+La base de datos "Corndb" proporciona una estructura sólida para una aplicación de transferencias de dinero. Con las dos tablas "Users" y "Transactions", se pueden realizar y almacenar fácilmente transacciones entre los usuarios de la aplicación. Además, la base de datos es escalable y se puede ampliar para incluir más funcionalidades y características, según sea necesario.
