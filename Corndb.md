@@ -9,7 +9,7 @@ userPhoneNumber (clave primaria): el número de teléfono del usuario.
 userName: el nombre del usuario.
 userLastName: el apellido del usuario.
 userEmail: el correo electrónico del usuario.
-balance: el saldo actual del usuario.
+
 Transactions
 La tabla "Transactions" se utiliza para almacenar información sobre las transacciones realizadas por los usuarios de la aplicación. Contiene las siguientes columnas:
 
