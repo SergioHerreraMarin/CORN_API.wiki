@@ -1,7 +1,5 @@
 Bienvenido a la Wiki de la base de datos "Corndb". Esta base de datos ha sido diseñada para ser utilizada en una aplicación de transferencias de moneda, y se compone de dos tablas: "Users" y "Transactions".
 
-![dbDiagrama](https://user-images.githubusercontent.com/73801768/221921444-f6fc47f3-f052-4d74-87e6-a502b7c2665c.png)
-
 La base de datos "Corndb" se compone de dos tablas:
 
 Users
@@ -27,6 +25,6 @@ timeFinish: la fecha y hora en que se completó la transacción.
 timeAccept: la fecha y hora en que se aceptó la transacción.
 Las columnas "origin" y "destination" son claves externas que se refieren a la columna "userPhoneNumber" de la tabla "Users".
 
-![image](https://user-images.githubusercontent.com/73801768/220382803-9462d976-6d0d-4703-b6e3-18675c948e1b.png)
+![dbDiagrama](https://user-images.githubusercontent.com/73801768/221921444-f6fc47f3-f052-4d74-87e6-a502b7c2665c.png)
 
 La base de datos "Corndb" proporciona una estructura sólida para una aplicación de transferencias de dinero. Con las dos tablas "Users" y "Transactions", se pueden realizar y almacenar fácilmente transacciones entre los usuarios de la aplicación. Además, la base de datos es escalable y se puede ampliar para incluir más funcionalidades y características, según sea necesario.
