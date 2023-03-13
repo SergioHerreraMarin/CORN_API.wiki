@@ -30,6 +30,6 @@ timeFinish: la fecha y hora en que se completó la transacción.
 timeAccept: la fecha y hora en que se aceptó la transacción.
 Las columnas "origin" y "destination" son claves externas que se refieren a la columna "userPhoneNumber" de la tabla "Users".
 
-![DiagramaCorndb](https://user-images.githubusercontent.com/95937006/223155081-69793191-fb76-4043-bfbc-cfc95701d335.jpg)
+![image](https://user-images.githubusercontent.com/73801768/224802439-bf03f34a-caf2-40c9-baaf-fe2aa4ed7848.png)
 
 La base de datos "Corndb" proporciona una estructura sólida para una aplicación de transferencias de dinero. Con las dos tablas "Users" y "Transactions", se pueden realizar y almacenar fácilmente transacciones entre los usuarios de la aplicación. Además, la base de datos es escalable y se puede ampliar para incluir más funcionalidades y características, según sea necesario.
